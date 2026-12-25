@@ -70,9 +70,7 @@ PC-FI의 모든 애매한 것을 문과생 수준으로 설명하였습니다. �
 - [클래식 읽어주는 남자](https://youtu.be/GxSiC4yVCgA?si=rBzbf_M8WB2Pct4l) — 도입부로 게임 끝내는 클래식 음악
 - [클래식 읽어주는 남자](https://youtu.be/wtnpMDQGK5k?si=t9IY_FMC2gfL0Lac) — 도입부로 게임 끝내는 클래식 음악 2편
 - [FSS AI](https://youtu.be/hlD_fmVGYEM?si=OOLkvUPt4gdWuC0F) - he Five Star Stories Special: AI Live-Action Motor Head Mega Guide
-- [3Blue1Brown-한국어](https://youtu.be/wrguEHxk_EI?si=IcoOBguDgQduIN4w) - 뉴럴네트워크라는걸 들어 보셨다면 보셔야 할 영상
-- [마랑](https://youtu.be/Yyf_YmYzI38?si=m6KcMagnBPfs_bOV) - 상위 기종 쌉발라버리는 카메라 세팅
-- [마랑](https://youtu.be/C68oU9_xIGg?si=HmX0P-7DAsptLy35) - 초보도 영상 퀄리티 폭발! 클릭 한 번으로 금손 되는 카메라 설정법
+- [일상구구단](https://youtu.be/UT1z_4p7yl8?si=qdv7VZOXZ-MiRVZp) - 슬램덩크부터 드래곤볼, 명탐정 코난까지! 우리가 몰랐던 ZARD의 놀라운 이야기
 
 
 ## Youtube Music / Tidal
