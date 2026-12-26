@@ -55,9 +55,9 @@ title: 즐겨찾기
 - [정선근 TV](https://youtu.be/AxlByzM99Ag?si=O0i_pJ1FduxFbTpU) — 엎드려 하는 신전동작 톺아보기 - 목, 어깨, 팔꿈치 같이 아파도 가능합니다.
 - [정선근 TV](https://youtu.be/qT9E_VFwpO8?si=syIWMP62pJOf_2os) — 앉아 있을 때 신전동작을 반드시 해야하는 치명적인 이유!! (앉아서 하는 신전동작 톺아보기)
 - [정선근 TV](https://youtu.be/BnD8CFZRitM?si=S401V9bTu13U7vX2) — 엎드려 하는 신전동작
-- [정선근 TV]() — 
-- [정선근 TV]() — 
-- [정선근 TV]() — 
+- [정선근 TV](https://youtu.be/FgajWcb0feo?si=_TxFlnF9D84m7Rme) — 염증 빼는 척추 주사 관련 - 자주 묻는 질문(FAQ) 10가지 (부제) 이것은 신경차단인가?스테로이드주사인가?
+- [정선근 TV](https://youtu.be/R_d_RzR3TsI?si=caK11DXbrbQaUHpB) — 신전하면 디스크는 낫지만 협착은 더 심해지지 않나???
+- [정선근 TV](https://youtu.be/yK0XWkZUG4A?si=XoN5LS5-2B4xi-an) — 이것도 모르고 신전동작? 브레이크 없이 운전하는 격!
 - [정선근 TV]() — 
 
 
