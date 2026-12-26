@@ -58,7 +58,10 @@ title: 즐겨찾기
 - [정선근 TV](https://youtu.be/FgajWcb0feo?si=_TxFlnF9D84m7Rme) — 염증 빼는 척추 주사 관련 - 자주 묻는 질문(FAQ) 10가지 (부제) 이것은 신경차단인가?스테로이드주사인가?
 - [정선근 TV](https://youtu.be/R_d_RzR3TsI?si=caK11DXbrbQaUHpB) — 신전하면 디스크는 낫지만 협착은 더 심해지지 않나???
 - [정선근 TV](https://youtu.be/yK0XWkZUG4A?si=XoN5LS5-2B4xi-an) — 이것도 모르고 신전동작? 브레이크 없이 운전하는 격!
-- [정선근 TV]() — 
+- [정선근 TV](https://youtu.be/PsWx9Az5cwk?si=z5Syj8PL5Kay-3OZ) — 엎드려 허리 디스크 고치는 방법(Shorts)
+- [정선근 TV](https://youtu.be/pZpRA-5Vfis?si=gx0hz2J6LWJO_Th0) — 찢어진 디스크 다시 붙이는 척추위생 자세 제대로 잡는 법
+- [정선근 TV](https://youtu.be/nsXqiGMU3IM?si=G7nRig-WGv0yNrqf) — 3마라 3하라 몰아보기
+- [정선근 TV](https://youtu.be/BPhFnyLNHiw?si=sqaTRqy06Uau_AyU) — 골반 돌리지 마라 1.2
 
 
 ## Game
