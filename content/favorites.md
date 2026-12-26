@@ -23,13 +23,14 @@ title: 즐겨찾기
 
 
 ## ZARD
+- [ZARD Official](https://youtu.be/4VlVkdhBYAc?si=fme7sNTM34LGwRaM) - ZARD 35th Anniversary LIVE "What a beautiful memory ～forever moment～"
 - [ZARD Official](https://youtu.be/7Z8qjjg43iE?si=miTI_6hoei2ZhpZb) - かけがえのないもの ～WEZARD FLOWER GIFT 2026 ～
 - [ZARD Official](https://youtu.be/VC2gojErplM?si=yiobJM0v57vtk34M) - 心を開いて ～WEZARD SMILE GIFT 2026 ～
 - [ZARD Official](https://youtu.be/mtZBbVYWKAQ?si=-GnZMMD4E1nwoIGw) - WEZARD TV petit #16
 - [ZARD Official](https://youtu.be/yjRtujfn7fE?si=S3jJbMW6BmxiseBx) - WEZARD TV petit #12
 - [ZARD Official](https://youtu.be/_yj4sNzxBrw?si=mqV5mMMN7fEbRPCD) - WEZARD TV petit #9
 - [ZARD Official](https://youtu.be/HUTbH6ywrXk?si=di4JUTvYYLS2s6ms) - 心を開いて （Music Video）
-- [ZARD Official](https://youtu.be/4VlVkdhBYAc?si=fme7sNTM34LGwRaM) - ZARD 35th Anniversary LIVE "What a beautiful memory ～forever moment～"
+
 - [감성충전소](https://youtu.be/77MlBM6VHKo?si=BdUZz0pN8onf1lmi) - 젠 모두의 추억이 그리움으로 남겨졌구나.. ZARD 17주기 & 드래곤볼 헌정MAD "점점 마음이 이끌려" "Don't you see!"
 - [そら](https://youtu.be/LTunUsI15iw?si=pfXMiuDEKOchYVKs) - 명탐정 코난의 오프닝 테마 : 愛は暗闇の中で featuring ベルモット(사랑은 어둠 속에서 (featuring 베르무트))
 
