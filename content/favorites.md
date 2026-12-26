@@ -22,6 +22,11 @@ title: 즐겨찾기
 - [3Blue1Brown 한국어](https://youtu.be/wrguEHxk_EI?si=jzwu17-3xcNzp4Os) — 뉴럴네트워크라는걸 들어 보셨다면 보셔야 할 영상
 
 
+## ZARD
+- [감성충전소](https://youtu.be/77MlBM6VHKo?si=BdUZz0pN8onf1lmi) - 젠 모두의 추억이 그리움으로 남겨졌구나.. ZARD 17주기 & 드래곤볼 헌정MAD "점점 마음이 이끌려" "Don't you see!"
+
+
+
 ## 데이터 사이언스
 - [Kaggle](https://www.kaggle.com) — 데이터셋·경진대회
 
