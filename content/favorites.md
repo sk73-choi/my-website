@@ -24,6 +24,7 @@ title: 즐겨찾기
 
 ## ZARD
 - [감성충전소](https://youtu.be/77MlBM6VHKo?si=BdUZz0pN8onf1lmi) - 젠 모두의 추억이 그리움으로 남겨졌구나.. ZARD 17주기 & 드래곤볼 헌정MAD "점점 마음이 이끌려" "Don't you see!"
+- [そら](https://youtu.be/LTunUsI15iw?si=pfXMiuDEKOchYVKs) - 명탐정 코난의 오프닝 테마 : 愛は暗闇の中で featuring ベルモット(사랑은 어둠 속에서 (featuring 베르무트))
 
 
 
