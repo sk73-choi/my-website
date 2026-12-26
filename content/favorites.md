@@ -44,6 +44,7 @@ title: 즐겨찾기
 
 ## IT
 - [GitHub](https://github.com) — 코드 호스팅
+- [Windows Terminal Themes](https://windowsterminalthemes.dev/) — Windows Terminal Themes
 
 
 ## 건강
