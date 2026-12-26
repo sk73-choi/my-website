@@ -20,7 +20,7 @@ title: 즐겨찾기
 - [YOUTUBE](https://youtu.be/46HxP7kO9oY?si=bXQ4oZCiaRrVsOMr) — AI 시대의 필수 지식 MCP 이 영상 하나로 끝내세요(조코딩)
 - [YOUTUBE](https://youtu.be/DuwZKH2DMQ0?si=UevLQatD1mrpT_vd) — Obsidian LLM Wiki 초보자 설치부터 사용까지(편한IT)
 - [WEB](https://jesusiswith.us/class/llm-wiki/obsidian-llm-wiki-%EC%B4%88%EB%B3%B4%EC%9E%90-%EC%84%A4%EC%B9%98%EB%B6%80%ED%84%B0-%EC%82%AC%EC%9A%A9%EA%B9%8C%EC%A7%80/) — Obsidian LLM Wiki 초보자 설치부터 사용까지(편한IT)
-- [3Blue1Brown 한국어](https://youtu.be/wrguEHxk_EI?si=jzwu17-3xcNzp4Os) — 뉴럴네트워크라는걸 들어 보셨다면 보셔야 할 영상
+- [YOUTUBE](https://youtu.be/wrguEHxk_EI?si=jzwu17-3xcNzp4Os) — 뉴럴네트워크라는걸 들어 보셨다면 보셔야 할 영상(3Blue1Brown 한국어)
 
 
 ## ZARD
